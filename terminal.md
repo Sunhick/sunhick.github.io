@@ -1,6 +1,6 @@
 ---
 layout: terminal
-icon: fas fa-terminal
-order: 7
+permalink: /terminal/
 title: Terminal
+sitemap: false
 ---
