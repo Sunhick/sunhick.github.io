@@ -9,7 +9,7 @@ This is my Miryoku cheatsheet for the TOTEM, a 38-key wireless split keyboard ru
 
 <!-- On narrow screens such as a phone's outer display, scroll sideways instead of shrinking the labels below a readable size. -->
 <div style="overflow-x: auto;">
-<object type="image/svg+xml" data="/assets/img/totem-keymap.svg" style="display: block; width: 100%; min-width: 560px; max-width: 872px;">
+<object type="image/svg+xml" data="/assets/img/totem-keymap.svg" style="display: block; width: 100%; min-width: 500px; max-width: 872px;">
   TOTEM Miryoku keymap layout
 </object>
 </div>

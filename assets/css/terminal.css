@@ -230,6 +230,8 @@ button.cmd:hover {
 
 #command-form {
   display: flex;
+  flex-wrap: wrap;
+  /* on narrow phones a long prompt pushes the input to its own line */
   align-items: center;
 }
 
@@ -239,8 +241,8 @@ button.cmd:hover {
 
 .input-wrap {
   position: relative;
-  flex: 1;
-  min-width: 0;
+  flex: 1 1 12ch;
+  min-width: 12ch;
 }
 
 #command {
@@ -340,6 +342,17 @@ button.cmd:hover {
 
   .plain {
     padding: 16px;
+  }
+}
+
+/* iOS Safari zooms the page when you focus a text field under 16px.
+   Use 16px on touch screens. The ghost text must match the input exactly.
+   Kept last so it overrides the `font` shorthand on #command. */
+@media (pointer: coarse) {
+
+  #command,
+  .ghost {
+    font-size: 16px;
   }
 }
 

@@ -9,7 +9,7 @@ This is my Miryoku keymap reference for the Chocofi 36-key split keyboard. Miryo
 
 <!-- On narrow screens such as a phone's outer display, scroll sideways instead of shrinking the labels below a readable size. -->
 <div style="overflow-x: auto;">
-<object type="image/svg+xml" data="/assets/img/miryoku_keymap.svg" style="display: block; width: 100%; min-width: 560px; max-width: 788px;">
+<object type="image/svg+xml" data="/assets/img/miryoku_keymap.svg" style="display: block; width: 100%; min-width: 500px; max-width: 788px;">
   Miryoku keymap layout
 </object>
 </div>
