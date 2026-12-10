@@ -8,11 +8,13 @@ title: Portfolio
 A few things I've built outside of work, from hardware to security experiments and everyday tools.
 
 <style>
-  /* Two plain text columns split by a thin vertical rule; one column on narrow screens. */
-  .projects { columns: 2; column-gap: 3rem; column-rule: 1px solid var(--main-border-color, #ccc); }
+  /* Up to two plain text columns split by a thin vertical rule. Each column is at
+     least 18rem wide, so it drops to one column whenever the content area is too
+     narrow. That depends on the space left beside Chirpy's sidebar, not the screen
+     width, so it works on phones, tablets, foldables and laptops alike. */
+  .projects { columns: 18rem 2; column-gap: 3rem; column-rule: 1px solid var(--main-border-color, #ccc); }
   .projects .project { break-inside: avoid; margin-bottom: 1.5rem; }
   .projects .project p { margin: 0 0 0.25rem; }
-  @media (max-width: 768px) { .projects { columns: 1; } }
 </style>
 
 <div class="projects">

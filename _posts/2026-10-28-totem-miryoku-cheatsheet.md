@@ -7,9 +7,12 @@ tags: [totem, miryoku, zmk, keymap, split-keyboard, bluetooth, cheatsheet]
 
 This is my Miryoku cheatsheet for the TOTEM, a 38-key wireless split keyboard running ZMK. It's built from the compiled firmware keymap, so it matches what's actually on the board rather than what Miryoku documents in general.
 
-<object type="image/svg+xml" data="/assets/img/totem-keymap.svg" style="width: 100%; max-width: 872px;">
+<!-- On narrow screens such as a phone's outer display, scroll sideways instead of shrinking the labels below a readable size. -->
+<div style="overflow-x: auto;">
+<object type="image/svg+xml" data="/assets/img/totem-keymap.svg" style="display: block; width: 100%; min-width: 560px; max-width: 872px;">
   TOTEM Miryoku keymap layout
 </object>
+</div>
 
 **Legend**
 
